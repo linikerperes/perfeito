@@ -1,0 +1,4 @@
+interface:
+  display_name: "Perfeito"
+  short_description: "Execute, verifique e entregue com critérios claros"
+  default_prompt: "Use $perfeito para concluir esta tarefa e verificar o resultado antes de entregar."
